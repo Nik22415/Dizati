@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>DIZATI</title>
+<style>
+p{font-size: 20px;line-height: 1.5;}
+body{
+background-color:lightgray;
+font-family:Arial,sans-serif;
+text-align:center;}
+.image-container{position: relative;
+margin-right:auto;  
+width:100%;}
+.image-container p{
+position:absolute; bottom:45px; right:15px; color:lightgreen}
+nav{
+position:absolute;
+text-align:left;
+color:black;
+z-index:10;}
+nav a{
+padding: 10px 15px;}
+summary {list-style:none;
+font-size:35px; color:navy;}
+.sub-menu{font-size:20px;
+color:lightblue;}
+.info-details[open] {background:linear-gradient(to bottom,skyblue,lightgray); width:calc(100%-600px); margin:0 auto; text-align:center;}
+.info-details {
+p{font-size:34px; font-family:'Cascadia Code';}
+}
+img
+max-width:100%; height:auto;
+display:block;
+.image-wrapper{
+width:100%;}
+@media (max-width:768px){
+h1{font-size:1.2rem; word-break:break-word;}
+.details{position:relative;}
+.details[open]{position:absolute; width:90%; max-height:25vh; height:25vh;}
+.info-details[open] p{
+font-size:16px; font-family:'Cascadia Code'; max-height:35vh; overflow:auto;}
+.image-container p{font-size:0.9em; bottom:10px; right:10px; color:lightgreen;}
+.image-wrapper{
+ display:flex; flex-wrap:wrap; width:100%;}
+.image-wrapper> img {width:50%; max-height:193px;}}
+</style>
+</head>
+<body>
+<h1>Welcome to DIZATI, your experts in turnkey bathroom renovations<br> Build with heart and backed by our guarantee</h1>
+<nav>
+<details>
+<summary>Menu</summary>
+<details><summary class=sub-menu>Photos<br></summary><div class="image-wrapper"><img src="bath/IMG-20261202-WA0016.jpg" style="max-width:300px;height:auto;"><img src="bath/IMG-20261202-WA0009.jpg" style="max-width:300px; height:auto;"><img src="bath/IMG-20261202-WA0030.jpg" style="max-width:300px; height:auto;"><img src="bath/IMG-20261202-WA0046.jpg" style="max-width:300px; height:auto;"><img src="bath/IMG-20261202-WA0133.jpg" style="max-width:300px; height:auto;"></div></details>
+<details><summary class=sub-menu>Services<br></summary><p style="color:lightblue;">Tile installation<br>Plumbing<br>Fixture installation<br>Framing<br>Drywall instalation<br>Interior painting<br></p></details>
+<details><summary class=sub-menu>Contacts<br></summary><p style="color:blue; font-size:35px;">+1(647) 834 24 74</p></details>
+<details class="info-details"><summary>Learn more</summary><p>We provide complete bathroom renovations, handling everything from flooring, tiling, plumbing, lighting and insulation. Serving Toronto and GTA we handle everything. Our goal is to deliver the bathroom renovation expert of your dreams while eliminating headaches and staying on budget.<br> Dizati has been using cutting-edge technologies and advanced construction processes for over ten years, bringing joy to every client. Our vetted specialists build each property with passion and guarantee quality for everyone. </p></details>
+</details>
+</nav>
+<div class="image-wrapper">
+<div class="image-container">
+<img src="bath/1796262370590.jpg" style="width:100%; height:auto">
+<p>
+<span style="font-size: 1.25em;">turnkey bathroom renovations</span><br>
+including:<br>
+Tile installation<br>
+Plumbing and fixture installation<br>
+Framing<br>
+Drywall installation<br>
+Interior painting<br>
+</p>
+</div>
+</div>
+</body>
+</html>
